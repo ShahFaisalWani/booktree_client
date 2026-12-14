@@ -332,7 +332,7 @@ const orderExcel = async (modalData) => {
 
   const excelFile = workbookToFile(wb);
 
-  const emailObj = render(
+  const emailObj = await render(
     <OrderSupplier supplier={modalData?.supplier} date={thaiDate} />
   );
   const formData = new FormData();

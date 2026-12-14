@@ -113,8 +113,8 @@ const CustomDropdown = ({ order_id, status, customerObj }) => {
     );
   };
 
-  const sendEmail = (customerObj, track_id) => {
-    const emailObj = render(
+  const sendEmail = async (customerObj, track_id) => {
+    const emailObj = await render(
       <ConfirmDeliveryEmail track_id={track_id} customerObj={customerObj} />
     );
     const data = {

@@ -46,10 +46,10 @@ const PaymentBtn = ({ paymentMethod }) => {
   const userDetail = JSON.parse((user_order && user_order) || userObj);
 
   const sendEmail = async (order_num, order_date) => {
-    const cusEmailObj = render(
+    const cusEmailObj = await render(
       <ConfirmOrder order_num={order_num} order_date={order_date} />
     );
-    const adminEmailObj = render(
+    const adminEmailObj = await render(
       <AdminOrderEmail
         userDetail={userDetail}
         order_date={order_date}
